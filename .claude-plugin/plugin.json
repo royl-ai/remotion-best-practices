@@ -1,0 +1,9 @@
+{
+  "name": "remotion-best-practices",
+  "version": "0.1.0",
+  "description": "Best practices for Remotion - Video creation in React. Domain-specific knowledge for building programmatic videos with React.",
+  "author": {
+    "name": "Remotion"
+  },
+  "keywords": ["remotion", "video", "react", "animation"]
+}
